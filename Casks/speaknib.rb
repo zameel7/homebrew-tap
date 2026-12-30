@@ -2,8 +2,7 @@ cask "speaknib" do
   version "0.1.0"
   sha256 "b09d8ae105c01c5f0dd2932b065cf714f27a10a5144135e5215f5d628280618e"
 
-  url "https://github.com/zameel7/speaknib/releases/download/v#{version}/Speaknib_#{version}_aarch64.dmg",
-      verified: "github.com/zameel7/speaknib/"
+  url "https://github.com/zameel7/speaknib/releases/download/v#{version}/Speaknib_#{version}_aarch64.dmg"
   name "Speaknib"
   desc "Offline dictation into any app, and transcription of calls and files"
   homepage "https://speaknib.com/"
