@@ -1,6 +1,6 @@
 cask "speaknib" do
   version "0.2.0"
-  sha256 "a25207ced8b8c39a4ec8ff3d7fba989f9e28e04c60c5ea63f3c07ad557af7a31"
+  sha256 "4ad8b0d90ff5465df4e3418fdadd0213adb7d42625ecc197602b64024f15ff7d"
 
   url "https://github.com/zameel7/speaknib/releases/download/v#{version}/Speaknib_#{version}_aarch64.dmg"
   name "Speaknib"
